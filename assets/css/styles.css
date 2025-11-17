@@ -1,0 +1,743 @@
+/*=============== GOOGLE FONTS ===============*/
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Zen+Dots&display=swap');
+
+/*=============== VARIABLES CSS ===============*/
+:root {
+  /*========== Colors ==========*/
+  --first-color: hsl(11, 72%, 55%);
+  --first-color-dark: hsl(11, 63%, 50%);
+  --title-color: hsl(180, 4%, 98%);
+  --title-color-black: hsl(180, 4%, 12%);
+  --text-color: hsl(180, 4%, 72%);
+  --body-color: hsl(180, 12%, 8%);
+  --container-color: hsl(180, 6%, 12%);
+
+  /*========== Font family ==========*/
+  --body-font: 'Space Grotesk', sans-serif;
+  --second-font: 'Zen Dots', sans-serif;
+
+  /*========== Font sizes ==========*/
+  --big-font-size: 5rem;
+  --h1-font-size: 2.75rem;
+  --h2-font-size: 2.25rem;
+  --h3-font-size: 1.25rem;
+  --normal-font-size: 1rem;
+  --small-font-size: 0.875rem;
+
+  /*========== Font weight ==========*/
+  --font-regular: 400;
+  --font-semibold: 600;
+}
+
+/* Responsive typography */
+@media screen and (max-width: 1024px) {
+  :root {
+    --big-font-size: 2rem;
+    --h1-font-size: 1.75rem;
+    --h2-font-size: 1.5rem;
+    --h3-font-size: 1rem;
+    --normal-font-size: 0.938rem;
+    --small-font-size: 0.813rem;
+  }
+}
+
+/*=============== BASE ===============*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+button,
+input {
+  color: var(--text-color);
+  font-family: var(--body-font);
+  font-size: var(--normal-font-size);
+}
+
+body {
+  background-color: var(--body-color);
+  
+}
+
+h1,
+h2,
+h3 {
+  color: var(--title-color);
+  font-family: var(--second-font);
+  font-weight: var(--font-regular);
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  line-height: 150%;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button {
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+.container{
+  width: 80%;
+  margin: auto;
+}
+
+/*=============== HEADER & NAV ===============*/
+
+header{
+  background-color: var(--container-color);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+header .nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 5.5rem;
+}
+
+header .nav .logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.main_logo{
+  width: 24px;
+}
+
+.logo{
+  color: var(--title-color);
+}
+
+.list{
+  display: flex;
+  gap: 60px;
+}
+
+.list li a{
+  color: var(--title-color);
+  transition: 0.5s;
+}
+
+.list li a:hover{
+  color: var(--first-color);
+}
+
+.active-link{
+  color: var(--first-color);
+}
+
+.list .nav_button{
+  background-color: var(--title-color);
+  color: var(--title-color-black);
+  font-weight: var(--font-semibold);
+  padding: 15px;
+  transition: 0.5s;
+}
+
+.list .nav_button:hover{
+  background-color: var(--first-color-dark);
+  color: var(--title-color-black);
+}
+
+
+
+/*=============== MAIN ===============*/
+
+section{
+  padding: 5rem;
+}
+
+
+/*=============== HOME ===============*/
+
+
+.home .hom{
+  padding-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home_text{
+  padding-top: 4rem;
+}
+
+.home_text .home-subtitle{
+  color: var(--first-color);
+  font-size: var(--h1-font-size);
+}
+
+.home-title{
+  font-size: var(--big-font-size);
+  margin-block: 0.75rem 1.5rem;
+}
+
+.home-description{
+  max-width: 460px;
+  margin-bottom: 3rem;
+}
+
+.button{
+  background-color: var(--first-color);
+  color: #000;
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/*=============== LOGOS ===============*/
+
+.logos{
+  padding-block: 3.5rem 1rem;
+}
+
+.logos .logos_img{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.logos .logos_img img{
+  width: 190px;
+}
+
+/*=============== CHOOSE US ===============*/
+
+.choose .us{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8rem;
+}
+
+.choose_timing{
+  background-color: var(--first-color);
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 5px;
+}
+
+.choose_timing .choose-timing-title{
+  color: var(--body-color);
+  font-size: var(--h3-font-size);
+  margin-bottom: 10px;
+}
+
+.choose_timing .choose-time{
+  color: var(--first-color-dar);
+  font-size: 10px;
+}
+
+.section-subtitle{
+  color: var(--first-color);
+  font-size: var(--h3-font-size);
+  margin-bottom: 10px;
+}
+
+.section-title{
+  font-size: var(--h2-font-size);
+  margin-bottom: 20px;
+}
+
+.choose-description{
+  max-width: 800px;
+  margin-bottom: 40px;
+}
+
+.choose_data{
+  columns: 2;
+  row-gap: 2.5rem;
+}
+
+.num{
+  font-size: var(--h2-font-size);
+  margin-bottom: 0.25rem;
+}
+
+.choose-subtitle{
+  font-size: var(--small-font-size);
+}
+
+
+  /*=========== PROGRAM ===============*/
+
+.program{
+  text-align: cente;
+}
+
+.program .section-subtitle{
+  text-align: center;
+  font-weight: var(--small-font-size);
+}
+
+.program .section-title{
+  text-align: center;
+  font-size: var(--h1-font-size);
+}
+
+.program .all_boxs{
+  display: flex;
+  padding-top: 4rem;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box{
+  flex: 1 1 0;
+  min-width: 305px;
+  background-color: var(--container-color);
+  padding: 2rem;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.box:hover{
+  background-color: var(--first-color);
+}
+
+.box:hover :is(.program-number , .program-title , .program-description){
+  color: var(--title-color-black);
+  transition: 0.5s;
+}
+
+.box .program-number{
+  color: var(--first-color);
+  font-size: var(--h1-font-size);
+  font-family: var(--second-font);
+}
+
+.box .program-title{
+  font-size: var(--h3-font-size);
+  margin-block: 20px;
+}
+
+.box .program-description{
+  font-size: var(--small-font-size);
+}
+/* Card hover */
+
+/*=============== PRICING ===============*/
+.pricing .section-subtitle{
+  text-align: center;
+  font-weight: var(--small-font-size);
+}
+
+.pricing .section-title{
+  text-align: center;
+  font-size: var(--h1-font-size);
+}
+
+.pricing_container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 4rem;
+  flex-wrap: wrap;
+}
+
+.pricing_card{
+  flex: 1 1 0;
+  min-width: 305px;
+  background-color: var(--container-color);
+  padding: 2rem;
+}
+
+.pricing_card .pricing-title{
+  font-size: var(--h3-font-size);
+  font-family: var(--second-font);
+  margin-bottom: 10px;
+}
+
+.pricing_card .pricing-number{
+  font-size: var(--h2-font-size);
+  color: white;
+}
+
+.pricing_card .pricing-list{
+  padding-top: 20px;
+}
+
+.pricing-list .prircng_item{
+  padding: 10px;
+  margin: 8px;
+  
+}
+
+.prircng_item i{
+  color: var(--first-color);
+  font-size: 1.25rem;
+}
+
+.pricing_button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  padding: 15px 10px;
+  border-radius: 10px;
+}
+
+.pricing_active{
+  background-color: var(--first-color);
+}
+
+.pricing_active :is(.pricing-title , .pricing-number ,.prircng_item , .pricing-list ,  i){
+  color: var(--title-color-black);
+}
+/* Active card */
+
+/*=============== CALCULATE ===============*/
+
+.calculate .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calculate__description{
+  max-width: 500px;
+}
+
+.cal_form{
+  columns: 2;
+  gap: 1rem;
+  padding-top: 30px;
+}
+
+.cal_box{
+  position: relative;
+  border: 1px solid var(--text-color);
+}
+
+.cal_box input{
+  width: 100%;
+  padding: 1.5rem ;
+}
+
+.cal_box label{
+  position: absolute;
+  right: 1.5rem;
+  top: 1.25rem;
+  color: var(--title-color);
+}
+
+.cal_button{
+  width: 100%;
+}
+
+.cal_box input::-webkit-outer-spin-button,
+.cal_box input::-webkit-inner-spin-button{
+  -webkit-appearance: none;
+}
+
+/* .calculate .cal_img {
+  width: 500px;
+  background-color: rebeccapurple;
+  border-radius:  0 0 100vw 100vw;
+  position: relative;
+  z-index: 10;
+}
+
+.cal_img::before{
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  background-color: var(--first-color);
+} */
+
+.cal_img img{
+  width: 400px;
+  /* z-index: 10;
+  position: relative;
+  width: clamp(13rem, 6.6934rem + 17.5182vw , 19rem); */
+}
+.cal_message{
+  position: absolute;
+  transform: translateY(1rem);
+}
+/*=============== MARQUEE ===============*/
+
+.container_bg{
+  background-color: var(--first-color);
+  padding-block: 1.75rem;
+  display: flex;
+  overflow: hidden;
+}
+
+.marquee_list,
+.marquee_item{
+  display: flex;
+  column-gap: 1.75rem;
+}
+
+.marquee_list{
+  flex-shrink: 0;
+  animation: marquee 18s linear infinite;
+}
+
+.marquee_item{
+  align-items: center;
+  color: var(--title-color-black);
+  font-family: var(--second-font);
+  font-size: var(--h2-font-size);
+}
+
+.marquee_item i{
+  font-size: 1.25rem;
+}
+/* Animation */
+
+@keyframes marquee{
+  to{
+    transform: translateX(-100%);
+  }
+}
+/*=============== FOOTER ===============*/
+
+.footer .cotainer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.big_up{
+  padding: 20px;
+}
+
+.big_up .logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+}
+
+.big_up .footer-description{
+  margin-block: 20px;
+}
+
+.line input{
+  border: 2px solid var(--title-color);
+  padding: 1rem ;
+}
+
+.line .button{
+  padding: 1rem ;
+}
+
+.footer-content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  column-gap: 40px;
+  padding: 30px;
+}
+
+.footer_title{
+  font-size: var(--h3-font-size);
+  margin-bottom: 1.5rem;
+}
+
+.footer-content .footer-links li:not(:last-child){
+  margin-bottom: 0.75rem;
+}
+
+.footer-content .footer-link{
+  color: var(--text-color);
+  transition: 0.5s;
+}
+
+.footer-link:hover{
+  color: var(--first-color);
+}
+
+.copy .contain{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  margin-top: 7rem;
+}
+
+.copy .contain p{
+  font-size: var(--small-font-size);
+}
+
+.links{
+  display: flex;
+  gap: 20px;
+}
+
+.links a{
+  background-color: var(--first-color);
+  padding: 0.35rem;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  transition: 0.5s;
+}
+
+.links a:hover{
+  background-color: var(--title-color-black);
+  color: var(--title-color);
+}
+.links a i{
+  color: var(--title-color-black);
+}
+
+/*=============== SCROLL BAR ===============*/
+
+.scorollup{
+  position: fixed;
+  right: 3rem;
+  bottom: 3rem;
+  background-color: var(--first-color);
+  color: var(--title-color-black);
+  display: inline-block;
+  padding: 0.35rem;
+  font-size: 1.25rem;
+  z-index: 100;
+  transition: 0.5s;
+}
+
+.scorollup:hover{
+  background-color: var(--first-color-dark);
+  transform: translateY(-0.25rem);
+}
+
+/*=============== SCROLL UP ===============*/
+
+.show_scroll{
+  bottom: 3rem;
+}
+
+
+/* Show scroll up */
+
+/*=============== BREAKPOINTS ===============*/
+.open_menu,
+.close_menu{
+  display: none;
+}
+
+/* For large devices */
+@media screen and (max-width: 1200px) {
+  .us,
+  .program
+  {
+    gap: 4rem;
+  }
+  footer{
+    gap: 3.5rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  header{
+    background-color: transparent;
+  }
+  
+  .list{
+    height: 3.5rem;
+  }
+
+}
+
+/* For medium devices */
+@media screen and (max-width: 768px) {
+  .open_menu,
+  .close_menu{
+  display: block;
+}
+
+.list{
+  flex-direction: column;
+  position: absolute;
+  top: 10px;
+  right: -100%;
+  padding: 50px;
+  background-color: var(--first-color);
+  text-align: center;
+  border-radius: 10px;
+  width: 50%;
+  height: 650px;
+}
+
+.list.active{
+  right: 10px;
+}
+
+.list li a:hover{
+  color: var(--title-color-black);
+}
+
+.home .hom
+{
+  flex-direction: column-reverse;
+}
+
+.home img{
+  width: 350px;
+}
+
+.logos_img,
+.us
+{
+  flex-direction: column;
+}
+
+.calculate .container{
+  flex-direction: column-reverse;
+  gap: 3rem;
+}
+
+footer{
+  flex-direction: column;
+}
+}
+
+/* For small devices */
+@media screen and (max-width: 500px) {
+  body{
+    text-align: center;
+  }
+
+  p{
+    width: 100%;
+  }
+
+  h1{
+    font-size: var(--h2-font-size);
+  }
+}
