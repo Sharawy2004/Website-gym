@@ -16,11 +16,6 @@ close_menu.addEventListener(`click` , ()=>{
     list.classList.remove(`active`);
 })
 
-/*=============== CHANGE BACKGROUND HEADER ===============*/
-
-
-/*=============== REMOVE MENU MOBILE ===============*/
-
 /*=============== SCROLL SECTIONS ACTIVE LINK ===============*/
 
 let sections = document.querySelectorAll(`section[id]`);
@@ -34,9 +29,9 @@ function scrollActive(){
         let sectionId = current.getAttribute(`id`);
         let sectionClass = document.querySelector(`.nav_menu a[href= ` + sectionId +  `]`);
 
-        if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
-            sectionClass.classList.add("active-link");
-        }
+        // if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
+        //     sectionClass.classList.add("active-link");
+        // }
     });
 };
 
@@ -47,8 +42,7 @@ window.addEventListener(`scroll` , scrollActive);
 let scrollUp = () =>{
     let scorollup = document.querySelector(".scorollup");
 
-    this.scrollY >= 350 ? scorollup.classList.add(`show_scroll`)
-    : scorollup.classList.remove(`show_scroll`);
+    this.scrollY <= 250 ? scorollup.classList.add(`show_scroll`) : scorollup.classList.remove(`show_scroll`);
 };
 
 window.addEventListener(`scroll` , scrollUp);
@@ -74,12 +68,12 @@ let cal_form = document.querySelector(".cal_form");
 let cal_hig = document.querySelector(".cal_hig");
 let cal_wih = document.querySelector(".cal_wih");
 let cal_message = document.querySelector(".cal_message");
-
+let cal_button = document.querySelector(".cal_button");
 
 let calculatrBm = (e) => {
     e.preventDefault();
 
-    if(cal_hig.value === `` || cal_wih === ''){
+    if(cal_hig.value === '' || cal_wih.value === ''){
         cal_message.style.color=`red`;
         cal_message.textContent= `Fill in the Height and Weight 👨‍💻`;
 
@@ -112,6 +106,6 @@ let calculatrBm = (e) => {
 }
 
 
- cal_form.addEventListener("submit" , calculatrBm)
+ cal_form.addEventListener("submit" , calculatrBm);
 
  

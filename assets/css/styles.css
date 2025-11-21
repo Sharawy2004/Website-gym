@@ -171,6 +171,7 @@ header .nav .logo{
 
 section{
   padding: 5rem;
+  margin-bottom: 40px;
 }
 
 
@@ -640,6 +641,7 @@ section{
 
 .show_scroll{
   bottom: 3rem;
+  display: none;
 }
 
 
@@ -665,7 +667,7 @@ section{
 
 @media screen and (max-width: 1024px) {
   header{
-    background-color: transparent;
+    background-color: transparen;
   }
   
   .list{
@@ -722,8 +724,14 @@ section{
   gap: 3rem;
 }
 
-footer{
-  flex-direction: column;
+footer .line input{
+  padding: 0.5rem;
+  margin-bottom: 10px;
+  border: 1px solid var(--title-color);
+}
+
+footer button{
+  font-size: 15px;
 }
 }
 
@@ -739,5 +747,19 @@ footer{
 
   h1{
     font-size: var(--h2-font-size);
+  }
+
+  footer .foo{
+    display: flex;
+    flex-direction: column;
+  }
+
+  footer .copy .contain{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .links{
+    margin-top: 15px;
   }
 }
